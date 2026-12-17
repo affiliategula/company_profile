@@ -1,242 +1,638 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Samvara Software House - Mitra teknologi terpercaya untuk pengembangan web, aplikasi mobile, cloud, dan desain UI/UX.">
-  <title>Samvara | Software House &amp; Solusi Digital</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Website resmi [NAMA UMKM] — Produk lokal berkualitas tinggi, autentik, dan dibuat dengan sepenuh hati untuk pelanggan Indonesia." />
+  <title>[NAMA UMKM] — Produk Lokal &amp; Karya Nusantara Berkualitas</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Google Fonts: Fraunces (Display) & Plus Jakarta Sans (Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Header & Navigasi Utama -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#beranda" class="brand">
-        <strong>Samvara</strong>
-        <span>Software House</span>
+  <!-- Lightweight Page Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img src="assets/logo/logo.svg" alt="" class="preloader-logo" width="44" height="44" />
+      <div class="preloader-spinner"></div>
+    </div>
+  </div>
+
+  <!-- A. HEADER / NAVBAR -->
+  <header id="header" class="header">
+    <div class="container header-container">
+      <a href="#beranda" class="brand" aria-label="Beranda UMKM">
+        <img src="assets/logo/logo.svg" alt="Logo UMKM" class="brand-logo" width="40" height="40" />
+        <div class="brand-text">
+          <span class="brand-name" data-brand-name>[NAMA UMKM]</span>
+          <span class="brand-tagline" data-brand-tagline>Karya Lokal Nusantara</span>
+        </div>
       </a>
 
-      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">
-        Menu
-      </button>
-
-      <nav id="primary-nav" class="primary-nav" aria-label="Navigasi Utama">
-        <ul>
-          <li><a href="#beranda">Beranda</a></li>
-          <li><a href="#tentang">Tentang</a></li>
-          <li><a href="#layanan">Layanan</a></li>
-          <li><a href="#portofolio">Portofolio</a></li>
-          <li><a href="#tim">Tim</a></li>
-          <li><a href="#kontak">Kontak</a></li>
+      <nav id="nav-menu" class="nav-menu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang Kami</a></li>
+          <li><a href="#produk" class="nav-link">Produk</a></li>
+          <li><a href="#keunggulan" class="nav-link">Keunggulan</a></li>
+          <li><a href="#testimoni" class="nav-link">Testimoni</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
         </ul>
+        <a href="#kontak" class="btn btn-primary nav-cta-mobile">
+          <i data-lucide="message-circle" class="icon-sm"></i>
+          <span>Hubungi Kami</span>
+        </a>
       </nav>
+
+      <div class="header-actions">
+        <a href="#kontak" class="btn btn-primary btn-sm header-cta">
+          <i data-lucide="message-circle" class="icon-sm"></i>
+          <span>Hubungi Kami</span>
+        </a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- Section Hero -->
-    <section id="beranda" class="hero">
-      <div class="container">
-        <p class="eyebrow">Inovasi Teknologi Terukur</p>
-        <h1>Membangun Solusi Digital Masa Depan Bersama Samvara</h1>
-        <p class="hero-desc">
-          Samvara adalah software house yang membantu perusahaan dan startup merancang,
-          membangun, serta mengembangkan aplikasi web, mobile, dan infrastruktur cloud
-          yang cepat, aman, dan siap bertumbuh.
-        </p>
-        <div class="hero-actions">
-          <a href="#kontak" class="btn btn-primary">Konsultasi Proyek</a>
-          <a href="#portofolio" class="btn btn-secondary">Lihat Portofolio</a>
-        </div>
-
-        <dl class="stats-list">
-          <div class="stat-item">
-            <dt>Proyek Selesai</dt>
-            <dd>50+</dd>
+    <!-- B. HERO SECTION -->
+    <section id="beranda" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <i data-lucide="sparkles" class="icon-xs"></i>
+            <span>100% Produk Lokal Asli Indonesia</span>
           </div>
-          <div class="stat-item">
-            <dt>Klien Aktif</dt>
-            <dd>30+</dd>
+          <h1 class="hero-title">
+            Kualitas Autentik dari Tangan Pengrajin &amp; Pelaku <span class="text-accent">UMKM Terbaik</span>
+          </h1>
+          <p class="hero-desc">
+            <strong data-brand-name>[NAMA UMKM]</strong> menghadirkan beragam produk pilihan—mulai dari kuliner nusantara, kerajinan tangan, busana etnik modern, hingga perawatan alami—yang diracik dengan bahan baku pilihan dan standar mutu tinggi.
+          </p>
+          <div class="hero-actions">
+            <a href="#produk" class="btn btn-primary btn-lg">
+              <span>Lihat Produk</span>
+              <i data-lucide="arrow-right" class="icon-sm"></i>
+            </a>
+            <a href="#kontak" class="btn btn-outline btn-lg">
+              <i data-lucide="phone-call" class="icon-sm"></i>
+              <span>Hubungi Kami</span>
+            </a>
           </div>
-          <div class="stat-item">
-            <dt>Ketersediaan Sistem</dt>
-            <dd>99.9%</dd>
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <i data-lucide="shield-check" class="icon-md text-primary"></i>
+              <div>
+                <strong>Bahan Pilihan</strong>
+                <span>Alami &amp; Terkurasi</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i data-lucide="truck" class="icon-md text-primary"></i>
+              <div>
+                <strong>Kirim Seluruh RI</strong>
+                <span>Kemasan Aman &amp; Rapi</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i data-lucide="heart-handshake" class="icon-md text-primary"></i>
+              <div>
+                <strong>Pemberdayaan Lokal</strong>
+                <span>Karya Pengrajin Daerah</span>
+              </div>
+            </div>
           </div>
-        </dl>
-      </div>
-    </section>
+        </div>
 
-    <!-- Section Tentang Kami -->
-    <section id="tentang" class="section">
-      <div class="container">
-        <h2>Tentang Samvara</h2>
-        <p>
-          Berdiri dengan semangat menghadirkan rekayasa perangkat lunak berkualitas tinggi,
-          Samvara menggabungkan keahlian teknis, desain yang berpusat pada pengguna, dan
-          pendekatan agile untuk menjawab tantangan bisnis modern.
-        </p>
-
-        <div class="grid-3">
-          <article class="card">
-            <h3>Visi Kami</h3>
-            <p>Menjadi mitra teknologi strategis yang mendorong transformasi digital berkelanjutan di Indonesia.</p>
-          </article>
-          <article class="card">
-            <h3>Misi Kami</h3>
-            <p>Menghadirkan kode yang bersih, arsitektur sistem yang tangguh, serta pengalaman pengguna yang intuitif.</p>
-          </article>
-          <article class="card">
-            <h3>Nilai Utama</h3>
-            <p>Transparansi, keamanan data, ketepatan waktu, dan inovasi berkelanjutan di setiap baris kode.</p>
-          </article>
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrapper">
+            <img src="assets/images/hero-umkm.jpg" alt="Koleksi produk unggulan UMKM lokal Indonesia" class="hero-img" />
+            <div class="hero-floating-card">
+              <div class="floating-icon">
+                <i data-lucide="award" class="icon-md"></i>
+              </div>
+              <div>
+                <p class="floating-title">Kualitas Terjamin</p>
+                <p class="floating-sub">Produksi Higienis &amp; Fresh</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Section Layanan -->
-    <section id="layanan" class="section">
-      <div class="container">
-        <h2>Layanan Kami</h2>
-        <p>Solusi end-to-end yang disesuaikan dengan kebutuhan bisnis Anda.</p>
+    <!-- C. ABOUT US / TENTANG KAMI -->
+    <section id="tentang" class="about section section-alt">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-image-card">
+            <img src="assets/images/about-production.jpg" alt="Proses produksi dan pengemasan produk UMKM secara higienis dan teliti" class="about-img" loading="lazy" />
+            <div class="about-experience-badge">
+              <span class="exp-number">2020</span>
+              <span class="exp-text">Melayani Pelanggan Sejak</span>
+            </div>
+          </div>
+        </div>
 
-        <div class="grid-2">
-          <article class="card service-card">
-            <h3>Pengembangan Web</h3>
-            <p>Membangun situs perusahaan, sistem ERP, hingga aplikasi web skala enterprise dengan performa tinggi.</p>
-          </article>
-          <article class="card service-card">
-            <h3>Aplikasi Mobile</h3>
-            <p>Pengembangan aplikasi Android dan iOS yang responsif, ringan, dan terintegrasi dengan API modern.</p>
-          </article>
-          <article class="card service-card">
-            <h3>Cloud &amp; DevOps</h3>
-            <p>Migrasi cloud, otomatisasi deployment (CI/CD), serta pemantauan server untuk keandalan maksimal.</p>
-          </article>
-          <article class="card service-card">
-            <h3>Desain UI/UX</h3>
-            <p>Riset pengguna, wireframe, dan prototipe interaktif untuk memastikan produk mudah digunakan.</p>
-          </article>
+        <div class="about-content reveal">
+          <span class="section-eyebrow">Tentang Kami</span>
+          <h2 class="section-title">Cerita di Balik Setiap Karya <span data-brand-name>[NAMA UMKM]</span></h2>
+          <p class="about-lead">
+            Berawal dari semangat mengangkat potensi bahan baku lokal dan keterampilan perajin daerah, kami memulai perjalanan usaha ini dari dapur dan bengkel karya sederhana hingga dipercaya oleh ribuan pelanggan di berbagai kota.
+          </p>
+          <p class="about-text">
+            Setiap produk melewati proses seleksi bahan baku, pengerjaan yang teliti, serta pengemasan modern yang aman agar cita rasa, keindahan, dan manfaatnya tetap terjaga hingga ke tangan Anda.
+          </p>
+
+          <div class="vision-mission-grid">
+            <div class="vm-card">
+              <div class="vm-icon"><i data-lucide="compass" class="icon-md"></i></div>
+              <h3>Visi Kami</h3>
+              <p>Menjadi brand UMKM lokal terpercaya yang menghadirkan produk bernilai tinggi dan berdaya saing di pasar nasional.</p>
+            </div>
+            <div class="vm-card">
+              <div class="vm-icon"><i data-lucide="target" class="icon-md"></i></div>
+              <h3>Misi Kami</h3>
+              <p>Menjaga mutu bahan baku alami, memberdayakan tenaga kerja lokal, dan memberi pelayanan ramah serta pengiriman cepat.</p>
+            </div>
+          </div>
+
+          <div class="about-milestones">
+            <div class="milestone-item">
+              <strong>100%</strong>
+              <span>Bahan Lokal Terpilih</span>
+            </div>
+            <div class="milestone-item">
+              <strong>4+ Kategori</strong>
+              <span>Produk Unggulan</span>
+            </div>
+            <div class="milestone-item">
+              <strong>QC Ketat</strong>
+              <span>Standar Pengemasan</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Section Portofolio -->
-    <section id="portofolio" class="section">
+    <!-- D. PRODUCT SECTION / PRODUK -->
+    <section id="produk" class="products section">
       <div class="container">
-        <h2>Portofolio Pilihan</h2>
-        <p>Beberapa karya yang telah kami kembangkan bersama klien dari berbagai industri.</p>
-
-        <!-- Tombol filter disiapkan untuk interaksi JavaScript di Fase 3 -->
-        <div class="filter-group" role="group" aria-label="Filter Portofolio">
-          <button type="button" class="filter-btn active" data-filter="all">Semua</button>
-          <button type="button" class="filter-btn" data-filter="web">Web</button>
-          <button type="button" class="filter-btn" data-filter="mobile">Mobile</button>
-          <button type="button" class="filter-btn" data-filter="cloud">Cloud</button>
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Katalog Produk</span>
+          <h2 class="section-title">Produk Pilihan <span data-brand-name>[NAMA UMKM]</span></h2>
+          <p class="section-subtitle">
+            Temukan beragam produk unggulan yang dibuat dengan penuh ketelitian. Klik produk untuk melihat detail atau pesan langsung melalui WhatsApp.
+          </p>
         </div>
 
-        <div class="grid-3 portfolio-grid">
-          <article class="card portfolio-item" data-category="web">
-            <span class="badge">Web</span>
-            <h3>Nusantara Logistik Hub</h3>
-            <p>Platform manajemen armada dan pelacakan pengiriman real-time untuk perusahaan logistik nasional.</p>
-          </article>
+        <!-- Product Controls: Search, Category Filters, Price Sort -->
+        <div class="product-controls reveal">
+          <div class="search-box">
+            <i data-lucide="search" class="search-icon icon-sm"></i>
+            <input type="search" id="product-search" placeholder="Cari nama produk..." aria-label="Cari produk berdasarkan nama" />
+          </div>
 
-          <article class="card portfolio-item" data-category="mobile">
-            <span class="badge">Mobile</span>
-            <h3>SakuPay Mobile</h3>
-            <p>Aplikasi dompet digital dan pembayaran QRIS dengan autentikasi biometrik serta notifikasi instan.</p>
-          </article>
-
-          <article class="card portfolio-item" data-category="cloud">
-            <span class="badge">Cloud</span>
-            <h3>Samvara DataPulse</h3>
-            <p>Pipeline analitik data berbasis cloud yang memproses jutaan transaksi harian secara otomatis.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section Tim Inti -->
-    <section id="tim" class="section">
-      <div class="container">
-        <h2>Tim Inti Kami</h2>
-        <p>Digerakkan oleh para engineer dan desainer yang berdedikasi.</p>
-
-        <div class="grid-3">
-          <article class="card team-card">
-            <h3>Raka Pratama</h3>
-            <p class="role">CEO &amp; Lead Solutions Architect</p>
-            <p>Berpengalaman lebih dari 8 tahun merancang arsitektur sistem terdistribusi.</p>
-          </article>
-          <article class="card team-card">
-            <h3>Nadia Kusuma</h3>
-            <p class="role">Head of Engineering</p>
-            <p>Memimpin tim pengembangan full-stack dan penerapan praktik DevOps terbaik.</p>
-          </article>
-          <article class="card team-card">
-            <h3>Dimas Wijaya</h3>
-            <p class="role">Lead UI/UX Designer</p>
-            <p>Fokus pada sistem desain yang konsisten, aksesibilitas, dan pengalaman pengguna.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section Kontak -->
-    <section id="kontak" class="section">
-      <div class="container">
-        <h2>Hubungi Kami</h2>
-        <p>Siap memulai proyek digital Anda? Diskusikan kebutuhan Anda bersama tim Samvara.</p>
-
-        <div class="contact-layout">
-          <address class="contact-info">
-            <h3>Informasi Kontak</h3>
-            <p><strong>Email:</strong> <a href="mailto:halo@samvara.id">halo@samvara.id</a></p>
-            <p><strong>Telepon:</strong> <a href="tel:+62215550192">+62 21 555 0192</a></p>
-            <p><strong>Alamat:</strong> Jl. Teknologi Digital No. 42, Jakarta Selatan</p>
-          </address>
-
-          <form id="contact-form" class="contact-form" action="#" method="post">
-            <div class="form-group">
-              <label for="name">Nama Lengkap</label>
-              <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+          <div class="filter-sort-row">
+            <div id="category-filters" class="category-filters" role="group" aria-label="Filter kategori produk">
+              <!-- Populated dynamically by script.js -->
             </div>
 
-            <div class="form-group">
-              <label for="email">Alamat Email</label>
-              <input type="email" id="email" name="email" placeholder="nama@perusahaan.com" required>
-            </div>
-
-            <div class="form-group">
-              <label for="service">Layanan yang Dibutuhkan</label>
-              <select id="service" name="service">
-                <option value="web">Pengembangan Web</option>
-                <option value="mobile">Aplikasi Mobile</option>
-                <option value="cloud">Cloud &amp; DevOps</option>
-                <option value="uiux">Desain UI/UX</option>
+            <div class="sort-box">
+              <label for="product-sort" class="sr-only">Urutkan harga</label>
+              <i data-lucide="arrow-up-down" class="icon-xs"></i>
+              <select id="product-sort" aria-label="Urutkan produk">
+                <option value="featured">Urutan: Unggulan</option>
+                <option value="price-asc">Harga: Termurah</option>
+                <option value="price-desc">Harga: Termahal</option>
+                <option value="name-asc">Nama: A - Z</option>
               </select>
             </div>
+          </div>
+        </div>
 
-            <div class="form-group">
-              <label for="message">Detail Proyek</label>
-              <textarea id="message" name="message" rows="4" placeholder="Ceritakan kebutuhan proyek Anda..." required></textarea>
+        <!-- Responsive Product Grid -->
+        <div id="product-grid" class="product-grid">
+          <!-- Product cards rendered by script.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="product-empty" class="empty-state hidden">
+          <i data-lucide="package-search" class="icon-xl"></i>
+          <h3>Produk Tidak Ditemukan</h3>
+          <p>Maaf, tidak ada produk yang cocok dengan kata kunci atau kategori yang dipilih.</p>
+          <button id="reset-filters-btn" type="button" class="btn btn-outline btn-sm">Tampilkan Semua Produk</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. WHY CHOOSE US / KEUNGGULAN -->
+    <section id="keunggulan" class="features section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Mengapa Memilih Kami</span>
+          <h2 class="section-title">Komitmen Kualitas untuk Setiap Pelanggan</h2>
+          <p class="section-subtitle">
+            Kami percaya produk lokal layak mendapatkan standar kualitas, estetika, dan pelayanan terbaik.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="award" class="icon-lg"></i></div>
+            <h3>Kualitas Produk Terbaik</h3>
+            <p>Setiap item melewati tahap pemeriksaan kualitas sebelum dikemas agar selalu prima saat tiba di tangan Anda.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="tag" class="icon-lg"></i></div>
+            <h3>Harga Terjangkau</h3>
+            <p>Dipasarkan langsung dari produsen UMKM tanpa perantara panjang sehingga harga tetap jujur dan bersahabat.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="leaf" class="icon-lg"></i></div>
+            <h3>Bahan Baku Berkualitas</h3>
+            <p>Menggunakan bahan alami pilihan dari petani dan pengrajin lokal yang terjamin kesegaran serta keasliannya.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="shield-check" class="icon-lg"></i></div>
+            <h3>Proses Produksi Higienis</h3>
+            <p>Diproduksi di ruang kerja yang bersih dengan standar higienitas terjaga serta kemasan tertutup rapat.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="smile" class="icon-lg"></i></div>
+            <h3>Pelayanan Ramah</h3>
+            <p>Tim kami siap membantu konsultasi produk, pemesanan hampers, maupun pesanan grosir dengan respons cepat.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="zap" class="icon-lg"></i></div>
+            <h3>Pengiriman Cepat &amp; Aman</h3>
+            <p>Pengemasan rapi dengan pelindung ekstra dan bekerja sama dengan ekspedisi terpercaya ke seluruh Indonesia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. TESTIMONIAL SECTION -->
+    <section id="testimoni" class="testimonials section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Testimoni Pelanggan</span>
+          <h2 class="section-title">Apa Kata Mereka Tentang Produk Kami?</h2>
+          <p class="section-subtitle">
+            Ulasan berikut adalah contoh data demonstrasi tampilan testimoni pelanggan untuk pratinjau website UMKM.
+          </p>
+        </div>
+
+        <div class="testimonial-slider reveal" aria-label="Slider Testimoni Pelanggan">
+          <div class="testimonial-viewport">
+            <div id="testimonial-track" class="testimonial-track">
+              <!-- Populated by script.js -->
+            </div>
+          </div>
+
+          <div class="slider-controls">
+            <button id="testimonial-prev" class="slider-btn" type="button" aria-label="Testimoni sebelumnya">
+              <i data-lucide="chevron-left" class="icon-md"></i>
+            </button>
+            <div id="testimonial-dots" class="slider-dots" role="tablist" aria-label="Pilih testimoni">
+              <!-- Dots populated by script.js -->
+            </div>
+            <button id="testimonial-next" class="slider-btn" type="button" aria-label="Testimoni berikutnya">
+              <i data-lucide="chevron-right" class="icon-md"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. GALLERY SECTION -->
+    <section id="galeri" class="gallery section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Galeri UMKM</span>
+          <h2 class="section-title">Sekilas Aktivitas &amp; Karya Kami</h2>
+          <p class="section-subtitle">
+            Dokumentasi produk unggulan, proses produksi, hingga pengemasan rapi siap kirim. Klik foto untuk memperbesar.
+          </p>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid">
+          <!-- Gallery items rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- H. CALL TO ACTION -->
+    <section class="cta-banner section">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-content">
+            <span class="cta-badge">Bangga Buatan Indonesia</span>
+            <h2>Yuk, Dukung Produk Lokal dan UMKM Indonesia!</h2>
+            <p>
+              Setiap pembelian Anda turut menggerakkan ekonomi pengrajin dan pelaku usaha lokal. Konsultasikan kebutuhan Anda atau pesan langsung dengan mudah via WhatsApp.
+            </p>
+            <div class="cta-actions">
+              <a href="#" id="cta-whatsapp-btn" class="btn btn-accent btn-lg" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="message-circle" class="icon-sm"></i>
+                <span>Pesan via WhatsApp</span>
+              </a>
+              <a href="#produk" class="btn btn-outline-light btn-lg">
+                <i data-lucide="shopping-bag" class="icon-sm"></i>
+                <span>Lihat Katalog</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. CONTACT SECTION -->
+    <section id="kontak" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Hubungi Kami</span>
+          <h2 class="section-title">Siap Melayani Pertanyaan &amp; Pesanan Anda</h2>
+          <p class="section-subtitle">
+            Kunjungi workshop kami, hubungi lewat WhatsApp, atau kirim pesan melalui formulir di bawah ini.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Information & Map -->
+          <div class="contact-info-col reveal">
+            <div class="contact-info-card">
+              <h3>Informasi Kontak</h3>
+              <ul class="contact-details-list">
+                <li>
+                  <div class="contact-icon"><i data-lucide="message-square" class="icon-md"></i></div>
+                  <div>
+                    <span class="contact-label">WhatsApp</span>
+                    <a href="#" id="contact-wa-link" class="contact-value" target="_blank" rel="noopener noreferrer">+62 812-3456-7890</a>
+                  </div>
+                </li>
+                <li>
+                  <div class="contact-icon"><i data-lucide="mail" class="icon-md"></i></div>
+                  <div>
+                    <span class="contact-label">Email Bisnis</span>
+                    <a href="mailto:halo@umkm-contoh.id" id="contact-email-link" class="contact-value">halo@umkm-contoh.id</a>
+                  </div>
+                </li>
+                <li>
+                  <div class="contact-icon"><i data-lucide="map-pin" class="icon-md"></i></div>
+                  <div>
+                    <span class="contact-label">Alamat Usaha</span>
+                    <span id="contact-address" class="contact-value">Jl. Malioboro No. 123, Yogyakarta 55271</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="contact-icon"><i data-lucide="clock" class="icon-md"></i></div>
+                  <div>
+                    <span class="contact-label">Jam Operasional</span>
+                    <span id="contact-hours" class="contact-value">Senin – Sabtu, 08.00 – 17.00 WIB</span>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="contact-socials">
+                <span>Ikuti Media Sosial Kami:</span>
+                <div class="social-links">
+                  <a href="#" id="social-instagram" class="social-pill" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i data-lucide="instagram" class="icon-sm"></i>
+                    <span>Instagram</span>
+                  </a>
+                  <a href="#" id="social-facebook" class="social-pill" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i data-lucide="facebook" class="icon-sm"></i>
+                    <span>Facebook</span>
+                  </a>
+                  <a href="#" id="social-tiktok" class="social-pill" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                    <i data-lucide="music-2" class="icon-sm"></i>
+                    <span>TikTok</span>
+                  </a>
+                </div>
+              </div>
             </div>
 
-            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
-            <p id="form-status" class="form-status" aria-live="polite"></p>
-          </form>
+            <div class="map-card">
+              <iframe
+                title="Peta Lokasi Usaha UMKM"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=110.360%2C-7.800%2C110.372%2C-7.788&amp;layer=mapnik"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-col reveal">
+            <div class="contact-form-card">
+              <h3>Kirim Pesan</h3>
+              <p class="form-note">Lengkapi formulir berikut untuk konsultasi produk, kerja sama reseller, atau pemesanan khusus.</p>
+
+              <form id="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="contact-name">Nama Lengkap <span class="required">*</span></label>
+                  <input type="text" id="contact-name" name="name" placeholder="Contoh: Budi Santoso" required />
+                  <small class="error-msg" id="error-name"></small>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="contact-email">Email <span class="required">*</span></label>
+                    <input type="email" id="contact-email" name="email" placeholder="nama@email.com" required />
+                    <small class="error-msg" id="error-email"></small>
+                  </div>
+                  <div class="form-group">
+                    <label for="contact-phone">Nomor WhatsApp <span class="required">*</span></label>
+                    <input type="tel" id="contact-phone" name="phone" placeholder="081234567890" required />
+                    <small class="error-msg" id="error-phone"></small>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-subject">Subjek <span class="required">*</span></label>
+                  <input type="text" id="contact-subject" name="subject" placeholder="Contoh: Tanya stok atau pesan hampers" required />
+                  <small class="error-msg" id="error-subject"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">Pesan <span class="required">*</span></label>
+                  <textarea id="contact-message" name="message" rows="4" placeholder="Tuliskan detail pertanyaan atau pesanan Anda..." required></textarea>
+                  <small class="error-msg" id="error-message"></small>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg btn-block">
+                  <i data-lucide="send" class="icon-sm"></i>
+                  <span>Kirim &amp; Konfirmasi Pesan</span>
+                </button>
+              </form>
+
+              <!-- Honest Frontend Confirmation Box -->
+              <div id="form-feedback" class="form-feedback hidden" role="status" aria-live="polite">
+                <div class="feedback-icon">
+                  <i data-lucide="check-circle-2" class="icon-lg"></i>
+                </div>
+                <h4>Data Formulir Tervalidasi!</h4>
+                <p>
+                  Catatan: Website ini berjalan sebagai pratinjau frontend tanpa server backend, sehingga pesan belum dikirim ke server secara otomatis. Silakan lanjutkan pengiriman pesan Anda langsung ke WhatsApp kami agar segera direspons.
+                </p>
+                <div class="feedback-actions">
+                  <a href="#" id="feedback-wa-btn" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                    <i data-lucide="message-circle" class="icon-sm"></i>
+                    <span>Kirim via WhatsApp Sekarang</span>
+                  </a>
+                  <button type="button" id="feedback-reset-btn" class="btn btn-outline btn-sm">Tulis Pesan Baru</button>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
+  <!-- J. FOOTER -->
+  <footer class="footer">
     <div class="container">
-      <p>&copy; <span id="year">2026</span> Samvara Software House. Seluruh hak cipta dilindungi.</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#beranda" class="brand footer-brand-link">
+            <img src="assets/logo/logo.svg" alt="Logo UMKM" class="brand-logo" width="38" height="38" />
+            <div class="brand-text">
+              <span class="brand-name" data-brand-name>[NAMA UMKM]</span>
+              <span class="brand-tagline" data-brand-tagline>Karya Lokal Nusantara</span>
+            </div>
+          </a>
+          <p class="footer-desc">
+            Menghadirkan produk UMKM Indonesia yang berkualitas, autentik, dan dikemas modern untuk memenuhi kebutuhan harian hingga bingkisan spesial Anda.
+          </p>
+          <div class="footer-socials">
+            <a href="#" data-social="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i data-lucide="instagram" class="icon-sm"></i></a>
+            <a href="#" data-social="facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i data-lucide="facebook" class="icon-sm"></i></a>
+            <a href="#" data-social="tiktok" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i data-lucide="music-2" class="icon-sm"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#produk">Katalog Produk</a></li>
+            <li><a href="#keunggulan">Keunggulan</a></li>
+            <li><a href="#testimoni">Testimoni</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Kontak</h4>
+          <ul>
+            <li><i data-lucide="phone" class="icon-xs"></i> <span id="footer-wa">+62 812-3456-7890</span></li>
+            <li><i data-lucide="mail" class="icon-xs"></i> <span id="footer-email">halo@umkm-contoh.id</span></li>
+            <li><i data-lucide="map-pin" class="icon-xs"></i> <span id="footer-address">Jl. Malioboro No. 123, Yogyakarta</span></li>
+            <li><i data-lucide="clock" class="icon-xs"></i> <span id="footer-hours">Senin – Sabtu, 08.00 – 17.00 WIB</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> <strong data-brand-name>[NAMA UMKM]</strong>. Seluruh hak cipta dilindungi.</p>
+        <p class="footer-credit">Dibuat untuk mendukung kemajuan UMKM Indonesia.</p>
+      </div>
     </div>
   </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" class="icon-md"></i>
+  </button>
+
+  <!-- Product Detail Modal -->
+  <div id="product-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Tutup detail produk" data-close-modal>
+        <i data-lucide="x" class="icon-md"></i>
+      </button>
+      <div class="modal-body">
+        <div class="modal-image-wrap">
+          <img id="modal-product-img" src="" alt="" />
+          <span id="modal-product-badge" class="product-badge hidden">Unggulan</span>
+        </div>
+        <div class="modal-info">
+          <span id="modal-product-category" class="product-category-pill">Kategori</span>
+          <h3 id="modal-product-title" class="modal-title">Nama Produk</h3>
+          <p id="modal-product-price" class="modal-price">Rp 0</p>
+          <p id="modal-product-desc" class="modal-desc"></p>
+
+          <div class="modal-specs">
+            <h4>Informasi Produk</h4>
+            <ul id="modal-product-specs"></ul>
+          </div>
+
+          <div class="modal-order-controls">
+            <div class="qty-control">
+              <label for="modal-qty">Jumlah:</label>
+              <div class="qty-stepper">
+                <button type="button" id="qty-minus" aria-label="Kurangi jumlah">-</button>
+                <input type="number" id="modal-qty" value="1" min="1" max="99" aria-label="Jumlah pesanan" />
+                <button type="button" id="qty-plus" aria-label="Tambah jumlah">+</button>
+              </div>
+            </div>
+
+            <a href="#" id="modal-wa-btn" class="btn btn-primary btn-lg btn-block" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="message-circle" class="icon-sm"></i>
+              <span>Pesan Sekarang via WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="gallery-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau gambar galeri" aria-hidden="true">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <button type="button" class="lightbox-close" aria-label="Tutup galeri" data-close-lightbox>
+      <i data-lucide="x" class="icon-md"></i>
+    </button>
+    <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="Gambar sebelumnya">
+      <i data-lucide="chevron-left" class="icon-lg"></i>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" id="lightbox-next" class="lightbox-nav lightbox-next" aria-label="Gambar berikutnya">
+      <i data-lucide="chevron-right" class="icon-lg"></i>
+    </button>
+  </div>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Modular JavaScript (ES6+) -->
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
 
